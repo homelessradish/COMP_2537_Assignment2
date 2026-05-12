@@ -1,0 +1,7 @@
+<li class="list-group-item d-flex justify-content-between align-items-center">
+    <span><strong><%= user.name %></strong> <span class="badge bg-secondary ms-1"><%= user.user_type %></span></span>
+    <div>
+        <button class="btn btn-sm btn-success me-1" onclick="toAdmin(`<%= user.name %>`)">Promote to Admin</button>
+        <button class="btn btn-sm btn-danger" onclick="toUser(`<%= user.name %>`)">Demote to User</button>
+    </div>
+</li>

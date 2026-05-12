@@ -1,0 +1,21 @@
+<%- include("templates/header") %>
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="alert alert-danger" role="alert">
+                <h4 class="alert-heading">Signup Failed</h4>
+                <ul class="mb-0">
+                    <% if (!name) { %>
+                        <li>Name is required.</li>
+                    <% } %>
+                    <% if (!email) { %>
+                        <li>Email is required.</li>
+                    <% } %>
+                    <% if (!password) { %>
+                        <li>Password is required.</li>
+                    <% } %>
+                </ul>
+            </div>
+            <a href="/signup" class="btn btn-dark">Try Again</a>
+        </div>
+    </div>
+<%- include("templates/footer") %>
